@@ -1,6 +1,6 @@
 Appium-Python-Client==5.2.4
 attrs==25.4.0
-certifi==2025.10.5
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2025.10.5/48cba558-dd16-4f4c-b0de-f8ea1f2674bd/2ffeb911-3d22-4a6a-9d5e-edd41a72505a/certifi-2025.10.5-py3-none-any.whl#sha256=94427b366e867e3b5b3ebd8b707942079e43ac9308819a6e6966d3a41e3259c6
 exceptiongroup==1.3.0
 h11==0.16.0
 idna==3.11
